@@ -10,7 +10,7 @@ A Streamlit-based application that analyzes customer/team messages, detects SKU-
 * Stores flagged messages in outputs/flagged_messages.csv
 
 ### Part / SKU Matching
-* Matches message text with SKU descriptions from data/skus.csv
+* Matches message text with SKU descriptions from data/Item_data_SKU_cleaned.csv
 * Generates scores and matched keywords
 * Displays clean formatted match results
 
@@ -23,31 +23,8 @@ A Streamlit-based application that analyzes customer/team messages, detects SKU-
 * View all flagged messages
 * Filters by team or sender
 * Highlights rows (green = handled, red = pending)
-* One-click "Suggest Reply" and "Send Reply"
+* One-click "Suggest Reply" and "Send"
 * Automatically posts replies into group chat and updates session history
-
----
-
-## Project Structure
-
-SpareParts/
-│
-├── streamlit_app.py
-├── components/
-│   └── superuser_component.py
-├── src/
-│   ├── replier.py
-│   ├── sku_utils.py
-│   ├── database.py
-│   └── llm_utils.py   (optional)
-├── outputs/
-│   ├── flagged_messages.csv
-│   ├── debug_logs.txt
-│   └── sku_cache.json
-├── data/
-│   └── skus.csv
-└── README.md
-
 
 ---
 
@@ -94,7 +71,7 @@ The app opens automatically in your browser.
 
 ## SKU Matching Overview
 
-### SKU file format (data/skus.csv)
+### SKU file format (data/Item_data_SKU_cleaned.csv)
 csv
 sku,description
 00000030,Motor pin compatible with E-series models
@@ -108,7 +85,7 @@ sku,description
 2. Extract keywords
 3. Compare with each SKU description
 4. Save matched SKUs with scores
-5. Store result in CSV as matched_skus_json
+5. Store result
 
 ---
 
@@ -116,7 +93,7 @@ sku,description
 
 A message is flagged when it:
 
-* Contains a SKU-like number
+* Contains a SKU-like number or key word
 * Mentions compatibility (e.g., "fit", "model", "older version")
 * Requests identification ("what part is this?")
 * Is unclear or incomplete
@@ -138,9 +115,6 @@ json
   "explanation": "Matched number 30 and term 'pin'"
 }
 
-
-If LLM is enabled, text is refined but explanation + confidence come from template logic.
-
 ---
 
 ## Session State Sync
@@ -149,7 +123,7 @@ When a superuser sends a reply:
 
 * The message is added to DB
 * Marked handled in flagged_messages.csv
-* Added to st.session_state["history_<group>"]
+* Added to st.session_state["history_<group>"] and stored in db
 * Appears instantly in the group chat UI
 
 *No refresh needed.*
@@ -157,60 +131,22 @@ When a superuser sends a reply:
 ---
 
 ## Authentication
-
-### User structure
-python
-{
-  "id": "...",
-  "email": "...",
-  "role": "agent" | "super",
-  "full_name": "..."
-}
-
+Passwords are encrypted and matched at login to grant access.
 
 ### Dashboard access
-
-Dashboard only appears for:
-python
-if user["role"] == "super":
-    render_superuser_dashboard(user)
-
+Dashboard only appears for superuser.
 
 ---
 
 ## Configuration Files
 
-### skus.csv
+### Item_data_SKU_cleaned.csv
 Contains all SKU → description mappings.
 
 ### flagged_messages.csv
-Persistent log of all flagged messages.
+Persistent log of all flagged messages for easy access.
 
 ### database.py
-Must contain:
-* get_group_by_name(group_name)
-* add_message(group_id, sender_id, text)
+Contains heper functions.
 
 ---
-
-## Development Notes
-
-* If CSV parsing fails, verify commas and quotation marks
-* Do not use Excel "tab-separated" format
-* If multi-line messages exist, wrap text in quotes
-
----
-
-## Roadmap
-
-* Optional HuggingFace inference integration
-* Vector search for SKU descriptions
-* UI theming improvements
-* Automatic closure of old handled tickets
-
----
-
-## Support
-
-Need help with deployment, UI polishing, API integration, or Docker?  
-Just ask — I can generate those files too.
