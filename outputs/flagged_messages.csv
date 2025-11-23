@@ -1,0 +1,5 @@
+id,timestamp,team,sender,text,flagged,matched_skus_json,reason,handled,matched_skus_pretty,status
+45aca763-f62b-44ee-be12-5b193c7ec1ac,2025-11-23 11:16:38.607773,Finnish Service Team,Liisa Hartikainen,And do we have availability for SKU 00000013?,1,[],Contains SKU(s): ['00000013'],1,,Pending
+7b9b7919-b527-4ca0-9df8-a081f326a693,2025-11-23 11:14:51.064240,Swedish Service Team,Henrik Bjork,We need a new Shaft. Any idea if 00000012 is correct?,1,[],Contains keywords: ['new']; Contains SKU(s): ['00000012'],0,,Pending
+896307f9-69a2-4ddf-8575-270381647fe3,2025-11-23 11:13:06.547058,Finnish Service Team,Jani Lehtinen,Is Pin (00000030) compatible with older model?,1,[],Contains SKU(s): ['00000030'],0,,Pending
+963e1375-04eb-468b-a6ac-ab65b9a67ab3,2025-11-23 11:12:32.301456,Swedish Service Team,Erik Nilsson,Anyone know lead time for part 00000029?,1,[],"Contains keywords: ['lead time', 'part']; Contains SKU(s): ['00000029']",0,,Pending

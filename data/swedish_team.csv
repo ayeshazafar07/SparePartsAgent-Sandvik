@@ -1,0 +1,101 @@
+timestamp,team,sender,message,is_spare_part,matched_part_number,reason
+2025-11-12 07:43:53.042387,Swedish Service Team,henrik.bjork,We need a new WASHER. Any idea if 00000009 is correct?,1,00000009,Contains SKU '00000009' and part-related terms
+2025-11-08 17:42:53.042387,Swedish Service Team,marcus.sundberg,Can someone check the meeting notes?,0,,General conversation
+2025-11-21 08:59:53.042387,Swedish Service Team,henrik.bjork,Can we postpone the meeting?,0,,General conversation
+2025-11-08 14:56:53.042387,Swedish Service Team,marcus.sundberg,Can we postpone the meeting?,0,,General conversation
+2025-11-21 13:41:53.042387,Swedish Service Team,marcus.sundberg,Is WASHER (00000009) compatible with older model?,1,00000009,Contains SKU '00000009' and part-related terms
+2025-11-08 18:27:53.042387,Swedish Service Team,sofia.larsson,Do we have availability for SKU 00000012?,1,00000012,Contains SKU '00000012' and part-related terms
+2025-11-15 05:47:53.042387,Swedish Service Team,henrik.bjork,I'll join the call in 5 minutes.,0,,General conversation
+2025-11-13 14:43:53.042387,Swedish Service Team,sofia.larsson,Do we have availability for SKU 00000018?,1,00000018,Contains SKU '00000018' and part-related terms
+2025-11-11 23:34:53.042387,Swedish Service Team,erik.nilsson,"Need replacement part for HOSE, old code 00000025.",1,00000025,Contains SKU '00000025' and part-related terms
+2025-11-12 10:35:53.042387,Swedish Service Team,henrik.bjork,Please upload the PDF to the shared folder.,0,,General conversation
+2025-11-14 05:28:53.042387,Swedish Service Team,henrik.bjork,I'll join the call in 5 minutes.,0,,General conversation
+2025-11-12 00:53:53.042387,Swedish Service Team,sofia.larsson,Anyone know lead time for part 00000017?,1,00000017,Contains SKU '00000017' and part-related terms
+2025-11-10 04:33:53.042387,Swedish Service Team,erik.nilsson,Please upload the PDF to the shared folder.,0,,General conversation
+2025-11-15 20:14:53.042387,Swedish Service Team,marcus.sundberg,"Need replacement part for HOSE, old code 00000025.",1,00000025,Contains SKU '00000025' and part-related terms
+2025-11-14 19:02:53.042387,Swedish Service Team,henrik.bjork,Thanks for the info!,0,,General conversation
+2025-11-16 21:49:53.042387,Swedish Service Team,erik.nilsson,"Need replacement part for PIN, old code 00000029.",1,00000029,Contains SKU '00000029' and part-related terms
+2025-11-10 14:54:53.042387,Swedish Service Team,henrik.bjork,Anyone seen the new policy update?,0,,General conversation
+2025-11-18 23:43:53.042387,Swedish Service Team,erik.nilsson,Can we postpone the meeting?,0,,General conversation
+2025-11-19 14:41:53.042387,Swedish Service Team,erik.nilsson,Customer is asking about WASHER. Do we have stock?,1,00000009,Contains SKU '00000009' and part-related terms
+2025-11-10 21:36:53.042387,Swedish Service Team,henrik.bjork,Customer is asking about GASKET. Do we have stock?,1,00000003,Contains SKU '00000003' and part-related terms
+2025-11-12 06:17:53.042387,Swedish Service Team,henrik.bjork,Can we ship a DECAL out today? SKU 00000008.,1,00000008,Contains SKU '00000008' and part-related terms
+2025-11-12 02:40:53.042387,Swedish Service Team,sofia.larsson,Is Shaft (00000012) compatible with older model?,1,00000012,Contains SKU '00000012' and part-related terms
+2025-11-11 20:12:53.042387,Swedish Service Team,erik.nilsson,Lunch in 10? 😄,0,,General conversation
+2025-11-10 03:55:53.042387,Swedish Service Team,henrik.bjork,I'll join the call in 5 minutes.,0,,General conversation
+2025-11-15 14:12:53.042387,Swedish Service Team,henrik.bjork,Sounds good to me.,0,,General conversation
+2025-11-16 22:41:53.042387,Swedish Service Team,erik.nilsson,Anyone seen the new policy update?,0,,General conversation
+2025-11-19 12:52:53.042387,Swedish Service Team,henrik.bjork,Sounds good to me.,0,,General conversation
+2025-11-11 18:11:53.042387,Swedish Service Team,marcus.sundberg,"Need replacement part for CONNECTOR, old code 00000021.",1,00000021,Contains SKU '00000021' and part-related terms
+2025-11-15 04:21:53.042387,Swedish Service Team,erik.nilsson,Please upload the PDF to the shared folder.,0,,General conversation
+2025-11-09 09:29:53.042387,Swedish Service Team,erik.nilsson,Anyone know lead time for part 00000029?,1,00000029,Contains SKU '00000029' and part-related terms
+2025-11-08 10:10:53.042387,Swedish Service Team,erik.nilsson,Good morning everyone!,0,,General conversation
+2025-11-08 18:14:53.042387,Swedish Service Team,marcus.sundberg,Can someone check the meeting notes?,0,,General conversation
+2025-11-15 18:49:53.042387,Swedish Service Team,henrik.bjork,Sounds good to me.,0,,General conversation
+2025-11-20 01:36:53.042387,Swedish Service Team,henrik.bjork,Lunch in 10? 😄,0,,General conversation
+2025-11-15 14:34:53.042387,Swedish Service Team,henrik.bjork,Customer is asking about PIN. Do we have stock?,1,00000029,Contains SKU '00000029' and part-related terms
+2025-11-13 19:38:53.042387,Swedish Service Team,sofia.larsson,FYI: server maintenance tonight.,0,,General conversation
+2025-11-13 13:55:53.042387,Swedish Service Team,marcus.sundberg,Sounds good to me.,0,,General conversation
+2025-11-19 02:41:53.042387,Swedish Service Team,marcus.sundberg,Do we have availability for SKU 00000029?,1,00000029,Contains SKU '00000029' and part-related terms
+2025-11-19 02:14:53.042387,Swedish Service Team,sofia.larsson,Lunch in 10? 😄,0,,General conversation
+2025-11-12 12:09:53.042387,Swedish Service Team,henrik.bjork,Anyone know lead time for part 00000029?,1,00000029,Contains SKU '00000029' and part-related terms
+2025-11-18 10:36:53.042387,Swedish Service Team,erik.nilsson,Lunch in 10? 😄,0,,General conversation
+2025-11-12 00:58:53.042387,Swedish Service Team,erik.nilsson,Thanks for the info!,0,,General conversation
+2025-11-11 05:23:53.042387,Swedish Service Team,henrik.bjork,Good morning everyone!,0,,General conversation
+2025-11-15 04:38:53.042387,Swedish Service Team,henrik.bjork,I'll join the call in 5 minutes.,0,,General conversation
+2025-11-19 15:48:53.042387,Swedish Service Team,marcus.sundberg,FYI: server maintenance tonight.,0,,General conversation
+2025-11-17 00:09:53.042387,Swedish Service Team,henrik.bjork,Sounds good to me.,0,,General conversation
+2025-11-12 21:15:53.042387,Swedish Service Team,sofia.larsson,Do we have availability for SKU 00000029?,1,00000029,Contains SKU '00000029' and part-related terms
+2025-11-17 11:39:53.042387,Swedish Service Team,marcus.sundberg,FYI: server maintenance tonight.,0,,General conversation
+2025-11-12 02:01:53.042387,Swedish Service Team,erik.nilsson,Anyone know lead time for part 00000021?,1,00000021,Contains SKU '00000021' and part-related terms
+2025-11-13 03:45:53.042387,Swedish Service Team,henrik.bjork,We need a new CONNECTOR. Any idea if 00000021 is correct?,1,00000021,Contains SKU '00000021' and part-related terms
+2025-11-09 05:53:53.042387,Swedish Service Team,marcus.sundberg,"Need replacement part for BUSHING, old code 00000013.",1,00000013,Contains SKU '00000013' and part-related terms
+2025-11-20 14:39:53.042387,Swedish Service Team,henrik.bjork,Customer is asking about WASHER. Do we have stock?,1,00000009,Contains SKU '00000009' and part-related terms
+2025-11-15 01:30:53.042387,Swedish Service Team,erik.nilsson,Thanks for the info!,0,,General conversation
+2025-11-17 13:42:53.042387,Swedish Service Team,sofia.larsson,Is BUSHING (00000013) compatible with older model?,1,00000013,Contains SKU '00000013' and part-related terms
+2025-11-16 21:19:53.042387,Swedish Service Team,marcus.sundberg,Can we ship a DECAL out today? SKU 00000008.,1,00000008,Contains SKU '00000008' and part-related terms
+2025-11-08 16:46:53.042387,Swedish Service Team,henrik.bjork,Is GASKET (00000003) compatible with older model?,1,00000003,Contains SKU '00000003' and part-related terms
+2025-11-09 04:31:53.042387,Swedish Service Team,henrik.bjork,We need a new Guard. Any idea if 00000032 is correct?,1,00000032,Contains SKU '00000032' and part-related terms
+2025-11-14 22:12:53.042387,Swedish Service Team,sofia.larsson,Anyone seen the new policy update?,0,,General conversation
+2025-11-20 08:52:53.042387,Swedish Service Team,marcus.sundberg,Can we postpone the meeting?,0,,General conversation
+2025-11-12 09:50:53.042387,Swedish Service Team,erik.nilsson,Please upload the PDF to the shared folder.,0,,General conversation
+2025-11-17 16:26:53.042387,Swedish Service Team,marcus.sundberg,Can someone check the meeting notes?,0,,General conversation
+2025-11-10 04:33:53.042387,Swedish Service Team,erik.nilsson,FYI: server maintenance tonight.,0,,General conversation
+2025-11-08 03:44:53.042387,Swedish Service Team,sofia.larsson,FYI: server maintenance tonight.,0,,General conversation
+2025-11-11 07:08:53.042387,Swedish Service Team,marcus.sundberg,Do we have availability for SKU 00000021?,1,00000021,Contains SKU '00000021' and part-related terms
+2025-11-14 02:31:53.042387,Swedish Service Team,marcus.sundberg,Anyone know lead time for part 00000032?,1,00000032,Contains SKU '00000032' and part-related terms
+2025-11-16 20:23:53.042387,Swedish Service Team,henrik.bjork,I'll join the call in 5 minutes.,0,,General conversation
+2025-11-15 22:25:53.042387,Swedish Service Team,sofia.larsson,Anyone know lead time for part 00000021?,1,00000021,Contains SKU '00000021' and part-related terms
+2025-11-12 22:43:53.042387,Swedish Service Team,erik.nilsson,Urgent: replacement for SKU 00000008 needed by next week.,1,00000008,Contains SKU '00000008' and part-related terms
+2025-11-09 18:46:53.042387,Swedish Service Team,marcus.sundberg,FYI: server maintenance tonight.,0,,General conversation
+2025-11-17 09:28:53.042387,Swedish Service Team,henrik.bjork,Customer is asking about DECAL. Do we have stock?,1,00000008,Contains SKU '00000008' and part-related terms
+2025-11-20 17:37:53.042387,Swedish Service Team,henrik.bjork,Can we postpone the meeting?,0,,General conversation
+2025-11-10 02:50:53.042387,Swedish Service Team,sofia.larsson,Can someone check the meeting notes?,0,,General conversation
+2025-11-08 18:21:53.042387,Swedish Service Team,erik.nilsson,FYI: server maintenance tonight.,0,,General conversation
+2025-11-19 01:58:53.042387,Swedish Service Team,erik.nilsson,Do we have availability for SKU 00000031?,1,00000031,Contains SKU '00000031' and part-related terms
+2025-11-11 21:56:53.042387,Swedish Service Team,sofia.larsson,Anyone seen the new policy update?,0,,General conversation
+2025-11-19 15:50:53.042387,Swedish Service Team,sofia.larsson,Can someone check the meeting notes?,0,,General conversation
+2025-11-21 05:09:53.042387,Swedish Service Team,henrik.bjork,Sounds good to me.,0,,General conversation
+2025-11-17 03:52:53.042387,Swedish Service Team,marcus.sundberg,FYI: server maintenance tonight.,0,,General conversation
+2025-11-11 23:44:53.042387,Swedish Service Team,henrik.bjork,Lunch in 10? 😄,0,,General conversation
+2025-11-21 07:36:53.042387,Swedish Service Team,erik.nilsson,We need a new SHAFT. Any idea if 00000031 is correct?,1,00000031,Contains SKU '00000031' and part-related terms
+2025-11-21 02:01:53.042387,Swedish Service Team,erik.nilsson,We need a new Shaft. Any idea if 00000012 is correct?,1,00000012,Contains SKU '00000012' and part-related terms
+2025-11-10 05:24:53.042387,Swedish Service Team,henrik.bjork,We need a new WASHER. Any idea if 00000009 is correct?,1,00000009,Contains SKU '00000009' and part-related terms
+2025-11-09 09:11:53.042387,Swedish Service Team,marcus.sundberg,FYI: server maintenance tonight.,0,,General conversation
+2025-11-21 00:44:53.042387,Swedish Service Team,erik.nilsson,Is DECAL (00000008) compatible with older model?,1,00000008,Contains SKU '00000008' and part-related terms
+2025-11-16 22:38:53.042387,Swedish Service Team,marcus.sundberg,Can we ship a Guard out today? SKU 00000032.,1,00000032,Contains SKU '00000032' and part-related terms
+2025-11-18 08:16:53.042387,Swedish Service Team,erik.nilsson,Can we postpone the meeting?,0,,General conversation
+2025-11-10 11:18:53.042387,Swedish Service Team,sofia.larsson,Lunch in 10? 😄,0,,General conversation
+2025-11-20 03:45:53.042387,Swedish Service Team,erik.nilsson,Do we have availability for SKU 00000017?,1,00000017,Contains SKU '00000017' and part-related terms
+2025-11-18 06:40:53.042387,Swedish Service Team,erik.nilsson,Customer is asking about Washer. Do we have stock?,1,00000022,Contains SKU '00000022' and part-related terms
+2025-11-18 09:32:53.042387,Swedish Service Team,marcus.sundberg,I'll join the call in 5 minutes.,0,,General conversation
+2025-11-09 10:22:53.042387,Swedish Service Team,sofia.larsson,I'll join the call in 5 minutes.,0,,General conversation
+2025-11-08 16:31:53.042387,Swedish Service Team,erik.nilsson,Please upload the PDF to the shared folder.,0,,General conversation
+2025-11-20 22:45:53.042387,Swedish Service Team,marcus.sundberg,Can someone check the meeting notes?,0,,General conversation
+2025-11-18 22:47:53.042387,Swedish Service Team,marcus.sundberg,Can we postpone the meeting?,0,,General conversation
+2025-11-18 06:32:53.042387,Swedish Service Team,sofia.larsson,Please upload the PDF to the shared folder.,0,,General conversation
+2025-11-12 05:42:53.042387,Swedish Service Team,marcus.sundberg,FYI: server maintenance tonight.,0,,General conversation
+2025-11-11 21:36:53.042387,Swedish Service Team,sofia.larsson,Can someone check the meeting notes?,0,,General conversation
+2025-11-15 15:33:53.042387,Swedish Service Team,marcus.sundberg,Can we postpone the meeting?,0,,General conversation
+2025-11-10 17:03:53.042387,Swedish Service Team,erik.nilsson,Good morning everyone!,0,,General conversation
+2025-11-13 16:32:53.042387,Swedish Service Team,henrik.bjork,Is Plate (00000017) compatible with older model?,1,00000017,Contains SKU '00000017' and part-related terms
